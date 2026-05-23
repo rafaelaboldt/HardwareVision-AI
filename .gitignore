@@ -1,0 +1,22 @@
+# Dependências do Node
+node_modules/
+
+# Dependências e ambientes virtuais Python
+.venv/
+__pycache__/
+
+# Arquivos de runtime e uploads temporários
+.runtime/
+uploads/
+
+# Modelos pesados (recomendado não subir no git, a menos que use Git LFS)
+models_saved/*.pth
+models_saved/*.pt
+
+# Variáveis de ambiente
+.env
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
